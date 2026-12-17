@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RuralCare Connect</string>
+    <string name="title_activity_main">RuralCare Connect</string>
+    <string name="package_name">org.ruralcare.connect</string>
+    <string name="custom_url_scheme">org.ruralcare.connect</string>
+</resources>

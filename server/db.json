@@ -1,0 +1,415 @@
+{
+  "facilities": [
+    {
+      "id": "FAC-1",
+      "name": "Nandi Rural Community Hospital",
+      "type": "RURAL_HOSPITAL",
+      "district": "Chikkaballapur",
+      "address": "Main Road, Chikkaballapur",
+      "phone": "08156-272108",
+      "hours": "24x7 Emergency & OPD",
+      "services": [
+        "Emergency",
+        "General Medicine",
+        "Maternity",
+        "Pediatrics",
+        "Laboratory",
+        "Pharmacy"
+      ],
+      "approval": "APPROVED"
+    },
+    {
+      "id": "FAC-2",
+      "name": "Devanahalli Primary Health Centre",
+      "type": "PHC",
+      "district": "Bengaluru Rural",
+      "address": "Station Road, Devanahalli",
+      "phone": "080-27682112",
+      "hours": "8:30 AM - 4:30 PM",
+      "services": [
+        "OPD",
+        "ANC Checkups",
+        "Immunization",
+        "Pharmacy"
+      ],
+      "approval": "APPROVED"
+    },
+    {
+      "id": "FAC-3",
+      "name": "Doddaballapur District Hospital",
+      "type": "DISTRICT_HOSPITAL",
+      "district": "Bengaluru Rural",
+      "address": "TB Circle, Doddaballapur",
+      "phone": "080-27622345",
+      "hours": "24x7 Multi-Specialty",
+      "services": [
+        "ICU",
+        "Cardiology",
+        "Obstetrics",
+        "Radiology"
+      ],
+      "approval": "APPROVED"
+    },
+    {
+      "id": "FAC-4",
+      "name": "Arogya Jan Aushadhi Pharmacy",
+      "type": "PHARMACY",
+      "district": "Bengaluru Rural",
+      "address": "Opp. Devanahalli PHC",
+      "phone": "9845011223",
+      "hours": "8:00 AM - 9:00 PM",
+      "services": [
+        "Generic Medicines",
+        "Maternal Supplements"
+      ],
+      "approval": "APPROVED"
+    },
+    {
+      "id": "FAC-5",
+      "name": "Kaveri Diagnostic Laboratory",
+      "type": "DIAGNOSTIC_LAB",
+      "district": "Chikkaballapur",
+      "address": "Hospital Cross, Chikkaballapur",
+      "phone": "9845033445",
+      "hours": "7:00 AM - 7:00 PM",
+      "services": [
+        "Blood Tests",
+        "HbA1c",
+        "ECG"
+      ],
+      "approval": "APPROVED"
+    },
+    {
+      "id": "FAC-6",
+      "name": "Hassan Institute of Medical Sciences",
+      "type": "DISTRICT_HOSPITAL",
+      "district": "Hassan",
+      "address": "Sri Chamarajendra Hospital Rd, Hassan",
+      "phone": "08172-231699",
+      "hours": "24x7 Tertiary Care",
+      "services": [
+        "Emergency",
+        "Cardiology",
+        "Radiology",
+        "Pharmacy",
+        "Laboratory"
+      ],
+      "approval": "APPROVED"
+    },
+    {
+      "id": "FAC-7",
+      "name": "Belur Taluk General Hospital",
+      "type": "RURAL_HOSPITAL",
+      "district": "Hassan",
+      "address": "Temple Road, Belur, Hassan",
+      "phone": "08177-222108",
+      "hours": "24x7 Emergency & OPD",
+      "services": [
+        "OPD",
+        "Maternity",
+        "Laboratory",
+        "Pharmacy"
+      ],
+      "approval": "APPROVED"
+    }
+  ],
+  "users": [
+    {
+      "id": "USR-MXS1W16Y-8N8",
+      "code": "RC-PAT-8302",
+      "publicCode": "RC-PAT-8302",
+      "name": "bharath",
+      "fullName": "bharath",
+      "email": "bharath@gmail.com",
+      "mobile": "9483175671",
+      "password": "123456",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "PATIENT",
+      "status": "ACTIVE",
+      "facilityId": null,
+      "verified": false,
+      "hasSmartphone": true
+    },
+    {
+      "id": "USR-OWNER-1",
+      "code": "RC-OWNER-001",
+      "name": "Platform Owner",
+      "email": "owner@ruralcare.org",
+      "mobile": "9845000001",
+      "password": "ruralcare123",
+      "role": "PLATFORM_OWNER",
+      "status": "ACTIVE",
+      "mfa": "246810",
+      "facilityId": null
+    },
+    {
+      "id": "USR-ADM-1",
+      "code": "RC-ADM-001",
+      "name": "Dr. Mohan Krishna",
+      "email": "admin@ruralcare.org",
+      "mobile": "9845400001",
+      "password": "ruralcare123",
+      "role": "HOSPITAL_ADMIN",
+      "status": "ACTIVE",
+      "facilityId": "FAC-1"
+    },
+    {
+      "id": "USR-DOC-1",
+      "code": "RC-DOC-001",
+      "name": "Dr. Ananya Sharma",
+      "email": "doctor1@ruralcare.org",
+      "mobile": "9845200001",
+      "password": "ruralcare123",
+      "role": "DOCTOR",
+      "status": "ACTIVE",
+      "specialty": "General Medicine",
+      "facilityId": "FAC-1",
+      "verified": true
+    },
+    {
+      "id": "USR-DOC-2",
+      "code": "RC-DOC-002",
+      "name": "Dr. Priya Nair",
+      "email": "doctor2@ruralcare.org",
+      "mobile": "9845200002",
+      "password": "ruralcare123",
+      "role": "DOCTOR",
+      "status": "ACTIVE",
+      "specialty": "Obstetrics & Gynecology",
+      "facilityId": "FAC-3",
+      "verified": true
+    },
+    {
+      "id": "USR-PAT-1",
+      "code": "RC-PAT-101",
+      "name": "Lakshmi Devi",
+      "email": "patient1@ruralcare.org",
+      "mobile": "9845300010",
+      "password": "ruralcare123",
+      "role": "PATIENT",
+      "status": "ACTIVE",
+      "facilityId": null,
+      "hasSmartphone": true,
+      "village": "Chikkaballapur"
+    },
+    {
+      "id": "USR-PAT-2",
+      "code": "RC-PAT-102",
+      "name": "Ramesh Gowda",
+      "email": "patient2@ruralcare.org",
+      "mobile": "9845300011",
+      "password": "ruralcare123",
+      "role": "PATIENT",
+      "status": "ACTIVE",
+      "facilityId": null,
+      "hasSmartphone": false,
+      "village": "Hesaraghatta",
+      "assistedBy": "USR-ASHA-1"
+    },
+    {
+      "id": "USR-ASHA-1",
+      "code": "RC-ASHA-001",
+      "name": "Kavitha Gowda",
+      "email": "asha1@ruralcare.org",
+      "mobile": "9845100001",
+      "password": "ruralcare123",
+      "role": "ASHA",
+      "status": "ACTIVE",
+      "facilityId": "FAC-1"
+    },
+    {
+      "id": "USR-PHR-1",
+      "code": "RC-PHR-001",
+      "name": "Raghavendra Rao",
+      "email": "pharmacy@ruralcare.org",
+      "mobile": "9845500001",
+      "password": "ruralcare123",
+      "role": "PHARMACY_STAFF",
+      "status": "ACTIVE",
+      "facilityId": "FAC-1"
+    },
+    {
+      "id": "USR-LAB-1",
+      "code": "RC-LAB-001",
+      "name": "Shilpa Kulkarni",
+      "email": "lab@ruralcare.org",
+      "mobile": "9845600001",
+      "password": "ruralcare123",
+      "role": "LAB_STAFF",
+      "status": "ACTIVE",
+      "facilityId": "FAC-1"
+    }
+  ],
+  "medicines": [
+    {
+      "id": "MED-1",
+      "name": "Paracetamol 500mg",
+      "facilityId": "FAC-1",
+      "qty": 180,
+      "minThreshold": 30,
+      "expiry": "2027-06-30"
+    },
+    {
+      "id": "MED-2",
+      "name": "Amoxicillin 500mg",
+      "facilityId": "FAC-1",
+      "qty": 18,
+      "minThreshold": 25,
+      "expiry": "2027-04-15"
+    },
+    {
+      "id": "MED-3",
+      "name": "ORS Powder",
+      "facilityId": "FAC-1",
+      "qty": 240,
+      "minThreshold": 40,
+      "expiry": "2027-11-01"
+    },
+    {
+      "id": "MED-4",
+      "name": "Metformin 500mg",
+      "facilityId": "FAC-4",
+      "qty": 290,
+      "minThreshold": 40,
+      "expiry": "2027-09-01"
+    },
+    {
+      "id": "MED-5",
+      "name": "Paracetamol 500mg",
+      "facilityId": "FAC-6",
+      "qty": 420,
+      "minThreshold": 50,
+      "expiry": "2027-10-20"
+    },
+    {
+      "id": "MED-6",
+      "name": "Amlodipine 5mg",
+      "facilityId": "FAC-6",
+      "qty": 150,
+      "minThreshold": 30,
+      "expiry": "2027-08-15"
+    },
+    {
+      "id": "MED-7",
+      "name": "Iron & Folic Acid",
+      "facilityId": "FAC-7",
+      "qty": 14,
+      "minThreshold": 30,
+      "expiry": "2027-05-10"
+    }
+  ],
+  "transfers": [
+    {
+      "id": "TRF-1",
+      "medicineName": "Paracetamol 500mg",
+      "fromFacilityId": "FAC-6",
+      "toFacilityId": "FAC-1",
+      "qty": 50,
+      "status": "PENDING",
+      "date": "2026-12-17",
+      "requestedBy": "Raghavendra Rao"
+    }
+  ],
+  "diagnosticsCatalog": [
+    {
+      "id": "DIAG-1",
+      "name": "Complete Blood Count (CBC)",
+      "cost": 180
+    },
+    {
+      "id": "DIAG-2",
+      "name": "Malaria Rapid Test",
+      "cost": 0
+    },
+    {
+      "id": "DIAG-3",
+      "name": "Hemoglobin (Hb)",
+      "cost": 0
+    },
+    {
+      "id": "DIAG-4",
+      "name": "HbA1c (3-Month Sugar)",
+      "cost": 380
+    },
+    {
+      "id": "DIAG-5",
+      "name": "12-Lead ECG",
+      "cost": 100
+    }
+  ],
+  "appointments": [
+    {
+      "id": "APT-1",
+      "patientId": "USR-PAT-1",
+      "doctorId": "USR-DOC-1",
+      "facilityId": "FAC-1",
+      "date": "2026-12-17",
+      "slot": "10:30 AM",
+      "mode": "VIDEO",
+      "status": "CONFIRMED",
+      "reason": "Follow-up consultation",
+      "bookedById": "USR-PAT-1"
+    }
+  ],
+  "referrals": [
+    {
+      "id": "REF-1",
+      "patientId": "USR-PAT-1",
+      "fromDoctorId": "USR-DOC-1",
+      "toDoctorId": "USR-DOC-2",
+      "fromFacilityId": "FAC-1",
+      "toFacilityId": "FAC-3",
+      "reason": "Antenatal specialist evaluation",
+      "status": "SENT",
+      "date": "2026-12-17"
+    }
+  ],
+  "testBookings": [
+    {
+      "id": "TBK-1",
+      "patientId": "USR-PAT-1",
+      "facilityId": "FAC-1",
+      "testName": "Malaria Rapid Test",
+      "orderedById": "USR-DOC-1",
+      "orderedBy": "Dr. Ananya Sharma",
+      "status": "REPORT_READY",
+      "date": "2026-12-17",
+      "reportSummary": "Negative for Plasmodium falciparum & vivax. Normal slide."
+    },
+    {
+      "id": "TBK-2",
+      "patientId": "USR-PAT-2",
+      "facilityId": "FAC-1",
+      "testName": "Complete Blood Count (CBC)",
+      "orderedById": "USR-PAT-2",
+      "orderedBy": "Self",
+      "status": "BOOKED",
+      "date": "2026-12-17",
+      "reportSummary": ""
+    }
+  ],
+  "aiChats": {
+    "USR-MXS1W16Y-8N8": [
+      {
+        "role": "ai",
+        "text": "Hello! I am your RuralCare AI Health Assistant. Tap the microphone to speak or type your symptoms in English, Kannada, or Hindi."
+      },
+      {
+        "role": "user",
+        "text": "hi"
+      },
+      {
+        "role": "ai",
+        "text": "Hello! I am ready to help. Ask me about symptoms (like fever, cough, headache), why they happen, which doctor to visit, medicines, diagnostic tests, or how to book an appointment."
+      },
+      {
+        "role": "user",
+        "text": "fever"
+      },
+      {
+        "role": "ai",
+        "text": "For fever: rest well, drink plenty of fluids/ORS, and monitor your temperature. Consult a General Medicine doctor if it lasts more than 2–3 days or crosses 102°F (39°C)."
+      }
+    ]
+  }
+}
