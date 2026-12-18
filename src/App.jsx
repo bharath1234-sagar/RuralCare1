@@ -473,28 +473,39 @@ export default function App() {
   useEffect(() => {
     if (!apiBaseUrl) return;
     let active = true;
-    (async () => {
+
+    const pullFromServer = async () => {
       try {
-        const res = await fetch(`${apiBaseUrl}/state`);
+        const res = await fetch(`${apiBaseUrl}/state`, { cache: 'no-store' });
         if (!res.ok) return;
         const data = await res.json().catch(() => ({}));
         if (!active) return;
         setBackendConnected(true);
         if (data && data.state && typeof data.state === 'object' && Array.isArray(data.state.users)) {
           hydratedFromServerRef.current = true;
-          setDb((prev) => ({ ...prev, ...data.state }));
+          setDb((prev) => {
+            const prevStr = JSON.stringify(prev);
+            const next = { ...prev, ...data.state };
+            return JSON.stringify(next) === prevStr ? prev : next;
+          });
         } else {
           hydratedFromServerRef.current = true;
         }
       } catch {
         if (active) setBackendConnected(false);
       }
-    })();
+    };
+
+    pullFromServer();
+    const timer = setInterval(pullFromServer, 5000);
+    window.addEventListener('focus', pullFromServer);
+
     return () => {
       active = false;
+      clearInterval(timer);
+      window.removeEventListener('focus', pullFromServer);
     };
   }, [apiBaseUrl]);
-
   // Persist to localStorage and sync updates to backend server
   useEffect(() => {
     try {
