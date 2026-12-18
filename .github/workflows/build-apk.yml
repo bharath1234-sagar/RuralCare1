@@ -1,3 +1,4 @@
+
 name: Build RuralCare Connect Android APK
 
 on:
@@ -66,6 +67,9 @@ steps:
               xml = xml.replace("<application", perm + "\n    <application", 1)
       p.write_text(xml, encoding="utf-8")
       PY
+=======
+... existing code ...
+>>>>>>> aea7b7405eb5579bdd1e2b693829ded4115cfd47
 
   - name: Grant WebView camera/mic permissions in MainActivity.java
     run: |
@@ -103,8 +107,5 @@ steps:
     working-directory: android
     run: chmod +x gradlew && ./gradlew assembleDebug
 
-  - name: Upload APK artifact
-    uses: actions/upload-artifact@v4
-    with:
-      name: ruralcare-connect-debug-apk
-      path: android/app/build/outputs/apk/debug/app-debug.apk
+
+... existing code ...
