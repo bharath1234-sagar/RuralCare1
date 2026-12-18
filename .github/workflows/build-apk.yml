@@ -1,3 +1,4 @@
+... existing code ...
 name: Build RuralCare Connect Android APK
 
 on:
@@ -113,3 +114,6 @@ steps:
     with:
       name: ruralcare-connect-debug-apk
       path: android/app/build/outputs/apk/debug/app-debug.apk
+
+
+... existing code ...
