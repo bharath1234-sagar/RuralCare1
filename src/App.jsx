@@ -381,6 +381,9 @@ export default function App() {
   // Read optional runtime overrides safely
   const readEnvConfig = (key, fallback = '') => {
     try {
+      if (typeof import.meta !== 'undefined' && import.meta.env && import.meta.env[key]) {
+        return String(import.meta.env[key]);
+      }
       const g = typeof globalThis !== 'undefined' ? globalThis : {};
       if (g.__RURALCARE_ENV__ && g.__RURALCARE_ENV__[key]) return String(g.__RURALCARE_ENV__[key]);
       if (g.process && g.process.env && g.process.env[key]) return String(g.process.env[key]);
